@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Dashboard Cloud computing project</title>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    h2 {
+      text-align: center;
+      color: white;
+      margin-top: 20px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 900px;
+      margin: 20px auto;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    input {
+      width: 30%;
+      padding: 10px;
+      margin: 5px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 6px;
+      background: #667eea;
+      color: white;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #5a67d8;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+
+    th {
+      background: #667eea;
+      color: white;
+      padding: 10px;
+    }
+
+    td {
+      padding: 10px;
+      border-bottom: 1px solid #ddd;
+      text-align: center;
+    }
+
+    tr:hover {
+      background: #f1f1f1;
+    }
+
+    .title {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<h2>📊 Student Performance Dashboard</h2>
+
+<div class="container">
+
+  <div class="card">
+    <div class="title">Add Student</div>
+    <input id="name" placeholder="Name">
+    <input id="roll" placeholder="Roll No">
+    <button onclick="addStudent()">Add</button>
+  </div>
+
+  <div class="card">
+    <div class="title">Add Marks</div>
+    <input id="student_id" placeholder="Student ID">
+    <input id="subject" placeholder="Subject">
+    <input id="marks" placeholder="Marks">
+    <button onclick="addMarks()">Add</button>
+  </div>
+
+  <div class="card">
+    <div class="title">Student Data</div>
+    <button onclick="loadData()">Load Data</button>
+
+    <table id="table">
+      <tr>
+        <th>Student ID</th>
+        <th>Subject</th>
+        <th>Marks</th>
+      </tr>
+    </table>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
